@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: BeastMcMMORedeem
+  structure:
+    - type: space
+      key: beastmcmmoredeem
+      title: BeastMcMMORedeem
+      path: beastmcmmoredeem
+      default: true
+      content:
+        directory: ./docs/gitbook
+        language: en
